@@ -1,4 +1,4 @@
 boto3
 emoji
-sagemaker==2.247.1
+sagemaker==3.8.0
 scikit-learn==1.7.0
